@@ -2,7 +2,7 @@
 
 **A new sample-efficiency benchmark: train from scratch on a tiny, fixed dataset (~2M tokens) and score as high as possible on the ARC-AGI public evaluation sets.**
 
-Current SOTA: **70.25% on ARC-AGI-1 and 15.14% on ARC-AGI-2**, by looped mdlARC v3 at 19M parameters. Can we beat GPT-6 Astra?
+Current SOTA: **70.25% on ARC-AGI-1 and 15.14% on ARC-AGI-2**, by [Looped mdlARC v3](https://github.com/mvakde/mdlARC) at 19M parameters ([2nd Place Paper Award, ARC Prize 2026](https://arcprize.org/blog/arc-prize-2026-results-analysis#paper-awards)). Can we beat GPT-6 Astra?
 
 Today's AI methods are sample-inefficient: they need far more examples than a person to learn something new. That matters more every year. Compute is growing much faster than the supply of good data, so getting to far more capable systems will take methods that learn more from each example. Making progress on that needs a way to measure it, and a small benchmark where new tricks are cheap to try.
 
@@ -113,6 +113,7 @@ Add a folder `records/main/<YYYY-MM-DD>_<name>/` with a `README.md`, a `record.j
 ## Links
 
 - Write-up: [Looped mdlARC](https://mvakde.github.io/blog/looped-mdlarc/)
+- ARC Prize 2026 results: [2nd Place Paper Award ($20K)](https://arcprize.org/blog/arc-prize-2026-results-analysis#paper-awards)
 - Baseline code: [mvakde/mdlARC](https://github.com/mvakde/mdlARC)
 - Questions and proposals: [issues](https://github.com/mvakde/arc-data-squeeze/issues)
 
